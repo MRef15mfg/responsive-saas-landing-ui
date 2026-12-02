@@ -1,0 +1,77 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudPulse — Server Monitoring & Alerts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">CloudPulse</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#contact">Request Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Real-time Linux & Database Monitoring</h1>
+      <p>Track CPU spikes, PostgreSQL slow queries, and uptime incidents in one clean dashboard.</p>
+      <a href="#contact" class="btn-primary">Get Started</a>
+    </section>
+
+    <section id="features" class="container section">
+      <div class="section-header">
+        <h2>Core Modules</h2>
+        <div class="filter-group" role="group" aria-label="Filter modules">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="infra">Infrastructure</button>
+          <button class="filter-btn" data-filter="alerts">Alerts</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cards-grid">
+        <article class="card" data-category="infra">
+          <h3>Linux Agent</h3>
+          <p>Lightweight daemon tracking RAM, disk I/O, and systemd services with under 1% CPU overhead.</p>
+        </article>
+        <article class="card" data-category="infra">
+          <h3>PostgreSQL Inspector</h3>
+          <p>Detect table locks, connection pool exhaustion, and slow queries automatically.</p>
+        </article>
+        <article class="card" data-category="alerts">
+          <h3>Instant Webhooks</h3>
+          <p>Route critical incidents straight to Telegram, Slack, or custom HTTP endpoints.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Request Access</h2>
+      <form id="lead-form" class="form" novalidate>
+        <label>
+          Work Email
+          <input type="email" id="email" placeholder="alex@company.com" required />
+        </label>
+        <label>
+          Server Count
+          <select id="servers">
+            <option value="1-5">1 – 5 servers</option>
+            <option value="6-25">6 – 25 servers</option>
+            <option value="25+">25+ servers</option>
+          </select>
+        </label>
+        <button type="submit" class="btn-primary">Submit Request</button>
+        <p id="form-status" class="status-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
